@@ -1,11 +1,14 @@
 #include<iostream>
+#include"speechManager.h"
 using namespace std;
 
 
 int main()
 {
-	int i = INT_MAX;
-	i++;
-	cout << i;
+	speechManager sm;
+
+	sm.startMenu();
+
+
 	return 0;
 }
