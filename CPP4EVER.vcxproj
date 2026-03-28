@@ -26,6 +26,7 @@
     <None Include="needs.md" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="speaker.h" />
     <ClInclude Include="speechManager.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
@@ -34,7 +35,7 @@
     <ProjectGuid>{a0eba033-0f94-49bd-b49a-ac1c87620cc8}</ProjectGuid>
     <RootNamespace>CPP4EVER</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-    <ProjectName>SpeechContest</ProjectName>
+    <ProjectName>CPP4EVER</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
